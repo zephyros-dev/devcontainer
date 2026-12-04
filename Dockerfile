@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.12-debian-slim@sha256:1c5124a3f7e5ed7726c64bf64e498ce8ae070d73e8c26f4867eed4449882739b
+FROM ghcr.io/astral-sh/uv:0.13.13-debian-slim@sha256:30ec12669a921f9bc865bac187cd8fe402d9ef79f88a9d1c2caec8ab41af1705
 
 RUN rm -f /etc/apt/apt.conf.d/docker-clean; echo 'Binary::apt::APT::Keep-Downloaded-Packages "true";' > /etc/apt/apt.conf.d/keep-cache
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
